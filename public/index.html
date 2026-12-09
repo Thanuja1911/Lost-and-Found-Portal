@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost & Found Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Lost & Found Portal</h1>
+    <p>Helping you find what matters</p>
+</header>
+
+<main>
+    <section class="form-section">
+        <h2>Report an Item</h2>
+
+        <form id="itemForm">
+            <select id="type" required>
+                <option value="">Select Item Type</option>
+                <option value="Lost">Lost Item</option>
+                <option value="Found">Found Item</option>
+            </select>
+
+            <input type="text" id="name" placeholder="Item Name" required>
+
+            <input type="text" id="location" placeholder="Location" required>
+
+            <input type="text" id="contact" placeholder="Contact Number" required>
+
+            <textarea id="description" placeholder="Item Description"></textarea>
+
+            <button type="submit">Submit Item</button>
+        </form>
+
+        <p id="message"></p>
+    </section>
+
+    <section class="items-section">
+        <h2>Reported Items</h2>
+
+        <input type="text" id="search"
+            placeholder="Search by item name or location...">
+
+        <div id="itemsList"></div>
+    </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
